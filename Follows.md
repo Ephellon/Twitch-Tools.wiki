@@ -8,14 +8,14 @@
 
 ### Other options
 
-> When you receive a notification for a followed channel going live, head to it after `X` minutes
+> When participating in a raid, follow the channel being raided
 
-- After receiving a notification that a channel has gone live, the channel will be added to the **Up Next** section
+* After participating in a raid, the channel that was raided will be followed
 
-> When a followed channel's icon appears, head to it after `X` minutes
+> After watching `X` minutes of content, follow the channel
 
-- After a channel appears on the side panel, the channel will be added to the **Up Next** section
+* After continuously watching a channel for a set amount of time, the channel will be followed
 
-> Go to all streams after `X` minutes automatically
+> Follow all channels automatically
 
-- A combination of the two previous settings
+* Channels will be followed instantly
