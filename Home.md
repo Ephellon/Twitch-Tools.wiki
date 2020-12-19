@@ -43,6 +43,6 @@
 - [[Convert Emotes]] &mdash; When presented with emote-based text, convert the text into its corresponding emote (without requiring a subscription)
 - [[Kill Extensions]] &mdash; Do not allow Twitch&trade; extensions to display
 - [[Native Reply]] &mdash; Attempt to display Twitch&trade; replies
-- [[Prevent spam]] &mdash; Hide repetitive messages in chat
+- [[Prevent Spam]] &mdash; Hide repetitive messages in chat
 - [[Recover Pages]] &mdash; When the webpage fails to display, reload it
 - [[Use Fine Details]] &mdash; Allow the extension to use (not collect) Twitch&trade; API data
