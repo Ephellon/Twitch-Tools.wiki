@@ -16,7 +16,7 @@ For instance, to hide in-text ads you could use:
 
 > Case insensitive
 ```
-merch,promo,sponsor(ed)?
+merch,promo,sponsor
 ```
 </details>
 
@@ -42,6 +42,16 @@ Enter the username(s) you want to hide, preceded by `@`.
 ```
 </details>
 
+<details><summary>How to remove messages from certain badges</summary>
+
+Enter the badge(s) you want to hide, encased in `<>`.
+
+> Case insensitive
+```
+<badge>,<another badge>
+```
+</details>
+
 <details><summary>How to remove messages on certain channels</summary>
 
 Enter the text you want to hide, preceded by the channel's name.
@@ -49,6 +59,9 @@ Enter the text you want to hide, preceded by the channel's name.
 > Case insensitive
 ```
 /channelname text-to-hide
+/channelname :emote-to-hide:
+/channelname @username-to-hide
+/channelname <badge-to-hide>
 ```
 </details>
 
