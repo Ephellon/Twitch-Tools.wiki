@@ -1,6 +1,6 @@
 > When a channel you follow begins streaming, automatically go to it
 
-* The default option is `Do not go to any channels automatically`
+* The default value is `Do not go to any channels automatically`
 
 * When activate, the channel(s) will appear in the **Up Next** section
 
