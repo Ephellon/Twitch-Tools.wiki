@@ -4,7 +4,7 @@
 
 * When activate, the channel(s) will appear in the **Up Next** section
 
-![image](https://user-images.githubusercontent.com/8632548/102678276-965acc00-4164-11eb-872e-0e67a98f7a50.png)
+![first-in-line](https://user-images.githubusercontent.com/8632548/102678229-61e71000-4164-11eb-96bc-31189adcd876.png)
 
 ### Other options
 
