@@ -1,6 +1,6 @@
 > When watching a stream, automatically follow the channel
 
-* The default option is `Do not follow any channels automatically`
+* The default value is `Do not follow any channels automatically`
 
 * When activate, the current streamer will be followed after a set amount of time
 
