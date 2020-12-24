@@ -69,14 +69,14 @@ Enter the text you want to hide, preceded by the channel's name.
 
 Enter the RegExp you want to hide.
 
-For instance, if you want to hide all messages that the word `swear`
+For instance, if you want to hide all messages that contain the word `swear`
 
 > Case insensitive
 ```
 swears?
 ```
 
-* Will hide: swear, swears
+* Will hide: swear, swears, SWEAR, SWEARS...
 </details>
 
 ### Easy Filter
