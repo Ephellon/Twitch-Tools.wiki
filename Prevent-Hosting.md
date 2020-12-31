@@ -16,7 +16,7 @@
 
 * Any channel that's hosting will be left (if another channel is available)
 
-> Prevent hosting unfollowed channels
+> Prevent unfollowed channels from being hosted
 
 * Any channel that's hosting an unfollowed channel will be left (if another channel is available)
     * e.g. if you follow `channel A` (hosting) but not `channel B` (being hosted), leave the stream
