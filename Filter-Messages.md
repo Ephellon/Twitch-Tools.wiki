@@ -32,7 +32,7 @@ Enter the emote name you want to hide, padded by colons (`:`).
 
 <details><summary>How to remove messages from certain users</summary>
 
-*You could block the user via Twitch as well*
+*You can also block the user via Twitch as well*
 
 Enter the username(s) you want to hide, preceded by `@`.
 
