@@ -16,7 +16,7 @@
 
 * Any channel that's raiding will be left (if another channel is available)
 
-> Prevent raiding unfollowed channels
+> Prevent unfollowed channels from being raided
 
 * Any channel that's raiding an unfollowed channel will be left (if another channel is available)
     * e.g. if you follow `channel A` (raiding) but not `channel B` (being raided), leave the stream
