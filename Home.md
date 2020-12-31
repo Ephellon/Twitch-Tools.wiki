@@ -19,6 +19,7 @@
 - [[Filter Messages]] &mdash; Remove messages across all channels
 - [[Highlight Mentions]] &mdash; When someone mentions you (*@username*), highlight the message(s) in chat
 - [[Show pop-ups]] &mdash; When someone mentions you (*@username*), show a pop-up of the message(s)
+- [[Whisper Audio]] &mdash; When someone sends you a whisper, play a notification sound
 
 ### Currencies
 
@@ -40,6 +41,7 @@
 
 ### Experimental Features
 
+- [[Auto-Focus]] &mdash; When there is an increase in video activity, automatically pause other features
 - [[Convert Emotes]] &mdash; When presented with emote-based text, convert the text into its corresponding emote (without requiring a subscription)
 - [[Kill Extensions]] &mdash; Do not allow Twitch&trade; extensions to display
 - [[Native Reply]] &mdash; Attempt to display Twitch&trade; replies
