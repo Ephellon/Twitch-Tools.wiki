@@ -23,11 +23,13 @@
 <details><summary>Currencies</summary>
 
 - [[Convert Bits]]
+- [[Rewards Calculator]]
 </details>
 
 <details><summary>Customization</summary>
 
 - [[Away Mode]]
+- [[Points Receipt]]
 - [[Point Watcher]]
 - [[Watch Time]]
 </details>
