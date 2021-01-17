@@ -23,11 +23,13 @@
 
 ### Currencies
 
-- [[Convert Bits]] &mdash; When presented with Bits, show the true USD amount they represent
+- [[Convert Bits]] &mdash; When presented with __Bits__, show the true USD amount they represent
+- [[Rewards Calculator]] &mdash; Estimates how long a stream needs to be watched to redeem __Channel Point__ rewards.
 
 ### Customization
 
 - [[Away Mode]] &mdash; Choose where the **Away Mode** button is placed
+- [[Points Receipt]] &mdash; Choose where the **Points Receipt** text be displayed
 - [[Point Watcher]] &mdash; Choose where the **Point Watcher** is placed
 - [[Watch Time]] &mdash; Choose where the **Watch Time** is placed
 
