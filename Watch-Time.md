@@ -2,6 +2,6 @@
 
 * The default value is `Do not display`
 
-* When active, the text is placed after the stream's live time
+* When active, the text is placed after the stream's live time (`00:05:35` in the example)
 
-![image](https://user-images.githubusercontent.com/8632548/102681187-9cf53d80-417c-11eb-8c89-c0f2d8cba8dc.png)
+![points-receipt](https://user-images.githubusercontent.com/8632548/104834579-a6e28d00-585d-11eb-836a-dedf1bc13729.png)
