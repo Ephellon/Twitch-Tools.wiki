@@ -24,7 +24,7 @@
 ### Currencies
 
 - [[Convert Bits]] &mdash; When presented with __Bits__, show the true USD amount they represent
-- [[Rewards Calculator]] &mdash; Estimates how long a stream needs to be watched to redeem __Channel Point__ rewards.
+- [[Rewards Calculator]] &mdash; Estimates how long a stream needs to be watched to redeem __Channel Point__ rewards
 
 ### Customization
 
