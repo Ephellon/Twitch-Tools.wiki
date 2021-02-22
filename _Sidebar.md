@@ -23,6 +23,7 @@
 <details><summary>Currencies</summary>
 
 - [[Convert Bits]]
+- [[Channel Points Receipt]]
 - [[Rewards Calculator]]
 </details>
 
