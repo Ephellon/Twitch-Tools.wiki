@@ -12,6 +12,10 @@
 
 * All channels will be allowed to raid
 
+> Only raid to collect the bonus points
+
+* If there is a chance to collect channel points, continue raiding
+
 > Prevent all channels from raiding
 
 * Any channel that's raiding will be left (if another channel is available)
