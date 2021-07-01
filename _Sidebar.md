@@ -7,17 +7,27 @@
 - [[Claim Bonuses]]
 - [[First in Line]]
 - [[Follows]]
+- [[Kill Extensions]]
 - [[Next Channel]]
 - [[Prevent Hosting]]
 - [[Prevent Raiding]]
+- [[Prime Loot]]
 - [[Stay Live]]
+- [[View Mode]]
 </details>
 
 <details><summary>Chat &amp; Messaging</summary>
 
+- [[BetterTTV Emotes]]
 - [[Filter Messages]]
 - [[Highlight Mentions]]
+- [[Highlight Phrases]]
+- [[Native Reply]]
+- [[Notification Sounds]]
+- [[Prevent Spam]]
+- [[Recover Chat]]
 - [[Show pop-ups]]
+- [[Simplify Chat]]
 </details>
 
 <details><summary>Currencies</summary>
@@ -40,16 +50,14 @@
 - [[Keep Pop-out]]
 - [[Recover Ads]]
 - [[Recover Frames]]
+- [[Recover Pages]]
 - [[Recover Stream]]
 - [[Recover Video]]
 </details>
 
 <details><summary>Experimental Features</summary>
 
+- [[Auto-Focus]]
 - [[Convert Emotes]]
-- [[Kill Extensions]]
-- [[Native Reply]]
-- [[Prevent Spam]]
-- [[Recover Pages]]
-- [[Use Fine Details]]
+- [[Soft Unban]]
 </details>
