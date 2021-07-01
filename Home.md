@@ -9,17 +9,26 @@
 - [[Claim Bonuses]] &mdash; When the Bonus Channel Points button appears, click it
 - [[First in Line]] &mdash; When a channel you follow begins streaming, automatically go to it
 - [[Follows]] &mdash; When watching a stream, automatically follow the channel
+- [[Kill Extensions]] &mdash; Do not allow Twitch&trade; extensions to display
 - [[Next Channel]] &mdash; Decide how the next channel is chosen (after __Up Next__ is empty)
 - [[Prevent Hosting]] &mdash; When a channel begins hosting, go to the __Next Channel__
 - [[Prevent Raiding]] &mdash; When a raid begins, go to the __Next Channel__
+- [[Prime Loot]] &mdash; Claim and dismiss **Prime Gaming Loot** offers
 - [[Stay Live]] &mdash; When the current stream ends, got to the __Next Channel__
+- [[View Mode]] &mdash; Change the video layout when the page first loads
 
 ### Chat & Messaging
 
+- [[BetterTTV Emotes]] &mdash; Use [BetterTTV](https://betterttv.com/) emotes
 - [[Filter Messages]] &mdash; Remove messages across all channels
 - [[Highlight Mentions]] &mdash; When someone mentions you (*@username*), highlight the message(s) in chat
+- [[Highlight Phrases]] &mdash; When a phrase is found/used, highlight the message(s) in chat
+- [[Native Reply]] &mdash; Attempt to display Twitch&trade; replies
+- [[Notification Sounds]] &mdash; Play a notification sound for certain conditions
+- [[Prevent Spam]] &mdash; Hide repetitive messages in chat
+- [[Recover Chat]] &mdash; When chat is destroyed, attempt to recover it
 - [[Show pop-ups]] &mdash; When someone mentions you (*@username*), show a pop-up of the message(s)
-- [[Whisper Audio]] &mdash; When someone sends you a whisper, play a notification sound
+- [[Simplify Chat]] &mdash; Make chat easier to read and/or navigate
 
 ### Currencies
 
@@ -39,6 +48,7 @@
 - [[Keep Pop-out]] &mdash; Prevent the extension from destroying the pop-out of the stream
 - [[Recover Ads]] &mdash; When an advertisement freezes, attempt to recover it
 - [[Recover Frames]] &mdash; When the video fails to play for more than 15 seconds, reload the webpage
+- [[Recover Pages]] &mdash; When the webpage fails to display, reload it
 - [[Recover Stream]] &mdash; When the stream freezes, attempt to recover it
 - [[Recover Video]] &mdash; When the video fails to download, reload the webpage
 
@@ -46,8 +56,4 @@
 
 - [[Auto-Focus]] &mdash; When there is an increase in video activity, automatically pause other features
 - [[Convert Emotes]] &mdash; When presented with emote-based text, convert the text into its corresponding emote (without requiring a subscription)
-- [[Kill Extensions]] &mdash; Do not allow Twitch&trade; extensions to display
-- [[Native Reply]] &mdash; Attempt to display Twitch&trade; replies
-- [[Prevent Spam]] &mdash; Hide repetitive messages in chat
-- [[Recover Pages]] &mdash; When the webpage fails to display, reload it
-- [[Use Fine Details]] &mdash; Allow the extension to use (not collect) Twitch&trade; API data
+- [[Soft Unban]] &mdash; Display chat on channels you've been banned from
