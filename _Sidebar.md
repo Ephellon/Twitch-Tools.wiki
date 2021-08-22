@@ -39,9 +39,11 @@
 
 <details><summary>Customization</summary>
 
+- [[Accent Color]]
 - [[Away Mode]]
 - [[Points Receipt]]
 - [[Point Watcher]]
+- [[Stream Preview]]
 - [[Watch Time]]
 </details>
 
