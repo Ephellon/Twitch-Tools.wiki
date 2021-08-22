@@ -39,8 +39,10 @@
 ### Customization
 
 - [[Away Mode]] &mdash; Choose where the **Away Mode** button is placed
+- [[Accent Color]] &mdash; Choose the accent color for the extension
 - [[Points Receipt]] &mdash; Choose where the **Points Receipt** text be displayed
 - [[Point Watcher]] &mdash; Choose where the **Point Watcher** is placed
+- [[Stream Preview]] &mdash; Get a live video preview of streams when hovering over their channel (side panel)
 - [[Watch Time]] &mdash; Choose where the **Watch Time** is placed
 
 ### Video Recovery
