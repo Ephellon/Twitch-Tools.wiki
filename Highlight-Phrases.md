@@ -81,4 +81,4 @@ swears?
 
 * In conjunction with the phrase highlighters, you can also highlight users and emotes by selecting the `favorite` icon from their profile
 
-![easy-filter](https://user-images.githubusercontent.com/8632548/102678227-61e71000-4164-11eb-8aad-a8359a19d983.png)
+![easy-filter](https://user-images.githubusercontent.com/8632548/131419702-fc282c81-e038-48af-9cc8-ea84f9db8647.png)
