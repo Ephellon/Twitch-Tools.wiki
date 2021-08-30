@@ -74,7 +74,7 @@ For instance, if you want to highlight all messages that contain the word `swear
 swears?
 ```
 
-* Will hide: swear, swears, SWEAR, SWEARS...
+* Will highlight: swear, swears, SWEAR, SWEARS...
 </details>
 
 ### Easy highlighter
