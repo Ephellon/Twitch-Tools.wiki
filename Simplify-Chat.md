@@ -7,5 +7,5 @@
 
 ### Extras
 
-* Monotone Usernames &mdash; Makes all usernames white
-* Chat Font &mdash; Defines what font to use in chat
+- **Monotone Usernames** &mdash; Makes all usernames white
+- **Chat Font** &mdash; Defines what font to use in chat
