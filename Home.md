@@ -15,6 +15,7 @@
 - [[Prevent Raiding]] &mdash; When a raid begins, go to the __Next Channel__
 - [[Prime Loot]] &mdash; Claim and dismiss **Prime Gaming Loot** offers
 - [[Stay Live]] &mdash; When the current stream ends, got to the __Next Channel__
+- [[Time Zones]] &mdash; Convert times in the stream's title to your local time zone
 - [[View Mode]] &mdash; Change the video layout when the page first loads
 
 ### Chat & Messaging
@@ -38,12 +39,16 @@
 
 ### Customization
 
-- [[Away Mode]] &mdash; Choose where the **Away Mode** button is placed
 - [[Accent Color]] &mdash; Choose the accent color for the extension
+- [[Away Mode]] &mdash; Choose where the **Away Mode** button is placed
 - [[Points Receipt]] &mdash; Choose where the **Points Receipt** text is displayed
 - [[Point Watcher]] &mdash; Choose where the **Point Watcher** is placed
 - [[Stream Preview]] &mdash; Get a live video preview of streams when hovering over their channel (side panel)
 - [[Watch Time]] &mdash; Choose where the **Watch Time** is placed
+
+### Networking
+
+- [[Export Settings]] &mdash; Save/Load your settings from the cloud
 
 ### Video Recovery
 
