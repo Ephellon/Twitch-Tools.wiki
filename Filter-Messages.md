@@ -14,7 +14,7 @@ Enter the text you want to hide as a comma-separated list.
 
 For instance, to hide in-text ads you could use:
 
-> Case insensitive
+> Case insensitive, matches entire word
 ```
 merch,promo,sponsor
 ```
@@ -24,7 +24,7 @@ merch,promo,sponsor
 
 Enter the emote name you want to hide, padded by colons (`:`).
 
-> Case sensitive
+> Case sensitive, matches entire word
 ```
 :LUL:,:KEKW:
 ```
@@ -36,7 +36,7 @@ Enter the emote name you want to hide, padded by colons (`:`).
 
 Enter the username(s) you want to hide, preceded by `@`.
 
-> Case insensitive
+> Case insensitive, matches entire word
 ```
 @username,@otherUsername
 ```
@@ -46,9 +46,16 @@ Enter the username(s) you want to hide, preceded by `@`.
 
 Enter the badge(s) you want to hide, encased in `<>`.
 
-> Case insensitive
+> Case insensitive, matches partial word
 ```
 <badge>,<another badge>
+```
+
+Only part of badge names are required &rarr;
+```
+<cheer> = <cheer100> <cheer500> ...
+<mod> = <moderator>
+<bro> = <broadcaster>
 ```
 </details>
 
