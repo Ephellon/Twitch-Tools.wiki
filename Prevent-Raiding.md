@@ -27,4 +27,5 @@
     * but, if you follow both `A` and `B`, continue raiding
 
 ### Extras
-- **Greedy Raiding** &mdash; If a followed channel is detected raiding, **TTV Tools** will go to the channel to collect the raid points
+
+* Greedy Raiding &mdash; If a followed channel is detected raiding, **TTV Tools** will go to the channel to collect the raid points
