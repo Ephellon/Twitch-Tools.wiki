@@ -4,4 +4,4 @@
 
 ### Options
 
-- **Max Resubscriptions** &mdash; Allow this for up to `x` months
+* Max Resubscriptions &mdash; Allow this for up to `x` months
