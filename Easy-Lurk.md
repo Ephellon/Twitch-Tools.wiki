@@ -16,6 +16,6 @@
 
 ### Extras
 
-- **Hide Chat** &mdash; While lurking, hide chat
-- **Lurking Volume** &mdash; Keep the stream volume at `x`% while lurking
-- **Schedule** &mdash; Schedule **Easy Lurk** to turn off/on at certain times
+* Hide Chat &mdash; While lurking, hide chat
+* Lurking Volume &mdash; Keep the stream volume at `x`% while lurking
+* Schedule &mdash; Schedule **Easy Lurk** to turn off/on at certain times
