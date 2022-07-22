@@ -47,7 +47,7 @@
 - [[Accent Color]]
 - [[Easy Lurk]]
 - [[Hide Blank Ads]]
-- [[Points Receipt & Rank]]
+- [[Points Receipt and Rank]]
 - [[Point Watcher]]
 - [[Stream Preview]]
 - [[Watch Time]]
