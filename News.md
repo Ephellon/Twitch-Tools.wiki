@@ -1,5 +1,7 @@
 # 2022-06-16 (June 16)
 * As of `v5.15`, non-English languages will no longer be supported. They will be removed `v5.30`
 
+----
+
 # 2022-07-22 (July 22)
 * As `v5.30` approaches, some features may be removed
