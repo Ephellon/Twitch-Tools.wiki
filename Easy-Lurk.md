@@ -13,3 +13,9 @@
 </details>
 
 * When **Away Mode** is enabled, the stream's quality is set to its lowest possible setting (varies by channel)
+
+### Extras
+
+- **Hide Chat** &mdash; While lurking, hide chat
+- **Lurking Volume** &mdash; Keep the stream volume at `x`% while lurking
+- **Schedule** &mdash; Schedule **Easy Lurk** to turn off/on at certain times
