@@ -4,8 +4,6 @@
 
 * While active, the next channel to head to will be decided through a set of rules
 
-![image](https://user-images.githubusercontent.com/8632548/102679246-78449a00-416b-11eb-870e-aa22f23edd5d.png)
-
 ### Options
 
 > Go to a random channel
