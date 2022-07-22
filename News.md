@@ -4,4 +4,4 @@
 ----
 
 # 2022-07-22 (July 22)
-* As `v5.30` approaches, some features may be removed
+* As `v5.30` approaches, some language-dependent features may be removed
