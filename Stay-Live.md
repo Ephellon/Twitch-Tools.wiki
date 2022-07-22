@@ -6,4 +6,4 @@
 
 ### Extras
 
-- **Rerun→Offline** &mdash; All `Rerun` streams will be handled as if they were offline
+* Rerun&rarr;Offline &mdash; All `Rerun` streams will be handled as if they were offline
