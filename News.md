@@ -5,3 +5,4 @@
 
 # 2022-07-22 (July 22)
 * As `v5.30` approaches, some language-dependent features may be removed
+* There is a [know issue](https://github.com/Ephellon/Twitch-Tools/issues/6) with the wallet feature
