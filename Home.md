@@ -11,6 +11,7 @@
 - [[Follows]] &mdash; When watching a stream, automatically follow the channel
 - [[Kill Extensions]] &mdash; Do not allow Twitch&trade; extensions to display over the stream
 - [[Next Channel]] &mdash; Decide how the next channel is chosen (after __Up Next__ is empty)
+- [[Parse Commands]] &mdash; Parses commands found on the page
 - [[Prevent Hosting]] &mdash; When a channel begins hosting, go to the __Next Channel__
 - [[Prevent Raiding]] &mdash; When a raid begins, go to the __Next Channel__
 - [[Prime Loot]] &mdash; Claim and dismiss **Prime Gaming Loot** offers
