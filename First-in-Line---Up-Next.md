@@ -24,6 +24,6 @@
 
 ![image](https://user-images.githubusercontent.com/8632548/102679246-78449a00-416b-11eb-870e-aa22f23edd5d.png)
 
-- **One Instance** &mdash; Only the first tab to load **TTV Tools** will be allowed to use the **Up Next** queue
-- **Live Reminders** &mdash; Adds a button to "follow" the current channel
-- **Keep Reminders** &mdash; **Live Reminders** persist until manually removed
+* One Instance &mdash; Only the first tab to load **TTV Tools** will be allowed to use the **Up Next** queue
+* Live Reminders &mdash; Adds a button to "follow" the current channel
+* Keep Reminders &mdash; **Live Reminders** persist until manually removed
