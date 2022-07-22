@@ -25,3 +25,6 @@
 * Any channel that's raiding an unfollowed channel will be left (if another channel is available)
     * e.g. if you follow `channel A` (raiding) but not `channel B` (being raided), leave the stream
     * but, if you follow both `A` and `B`, continue raiding
+
+### Extras
+- **Greedy Raiding** &mdash; If a followed channel is detected raiding, **TTV Tools** will go to the channel to collect the raid points
