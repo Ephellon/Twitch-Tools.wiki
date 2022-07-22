@@ -19,3 +19,11 @@
 > Go to all streams after `X` minutes automatically
 
 - A combination of the two previous settings
+
+### Extras (Up Next)
+
+* The default value is `Go to a random channel`
+
+* While active, the next channel to head to will be decided through a set of rules
+
+![image](https://user-images.githubusercontent.com/8632548/102679246-78449a00-416b-11eb-870e-aa22f23edd5d.png)
