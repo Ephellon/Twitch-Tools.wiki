@@ -1,0 +1,1 @@
+> If the Stream Chat is not loaded (or suddenly destroyed), attempt to recover it
