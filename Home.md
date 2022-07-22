@@ -26,6 +26,7 @@
 - [[Filter Messages]] &mdash; Remove messages across all channels
 - [[Highlight Mentions]] &mdash; When someone mentions you (*@username*), highlight the message(s) in chat
 - [[Highlight Phrases]] &mdash; When a phrase is found/used, highlight the message(s) in chat
+- [[Link Maker]] &mdash; Turns links in chat into a preview card
 - [[Native Reply]] &mdash; Attempt to display Twitch&trade; replies
 - [[Notification Sounds]] &mdash; Play a notification sound for certain conditions
 - [[Prevent Spam]] &mdash; Hide repetitive messages in chat
@@ -42,8 +43,9 @@
 ### Customization
 
 - [[Accent Color]] &mdash; Choose the accent color for the extension
-- [[Away Mode]] &mdash; Choose where the **Away Mode** button is placed
-- [[Points Receipt]] &mdash; Choose where the **Points Receipt** text is displayed
+- [[Easy Lurk]] &mdash; Choose where the **Away Mode** button is placed
+- [[Hide Blank Ads]] &mdash; Hides Twitch&trade; Purple Screens of Death
+- [[Points Receipt & Rank]] &mdash; Choose where the **Points Receipt** text is displayed
 - [[Point Watcher]] &mdash; Choose where the **Point Watcher** is placed
 - [[Stream Preview]] &mdash; Get a live video preview of streams when hovering over their channel (side panel)
 - [[Watch Time]] &mdash; Choose where the **Watch Time** is placed
@@ -51,6 +53,7 @@
 ### Networking
 
 - [[Export Settings]] &mdash; Save/Load your settings from the cloud
+- [[Video Clips]] &mdash; Allows the user to record portions of a stream
 
 ### Video Recovery
 
