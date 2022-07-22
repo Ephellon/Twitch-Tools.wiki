@@ -7,7 +7,7 @@
 - [[Auto-Join]] &mdash; Automatically proceed to watch parties and mature streams
 - [[Claim Bonuses]] &mdash; When the Bonus Channel Points button appears, click it
 - [[Easy Lurk]] &mdash; Toggle between **low** and **auto** quality
-- [[First in Line]] &mdash; When a channel you follow begins streaming, automatically go to it
+- [[First in Line / Up Next]] &mdash; When a channel you follow begins streaming, automatically go to it
 - [[Follows]] &mdash; When watching a stream, automatically follow the channel
 - [[Kill Extensions]] &mdash; Do not allow Twitch&trade; extensions to display
 - [[Next Channel]] &mdash; Decide how the next channel is chosen (after __Up Next__ is empty)
