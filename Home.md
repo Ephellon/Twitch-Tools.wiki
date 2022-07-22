@@ -45,7 +45,7 @@
 - [[Accent Color]] &mdash; Choose the accent color for the extension
 - [[Easy Lurk]] &mdash; Choose where the **Away Mode** button is placed
 - [[Hide Blank Ads]] &mdash; Hides Twitch&trade; Purple Screens of Death
-- [[Points Receipt & Rank]] &mdash; Choose where the **Points Receipt** text is displayed
+- [[Points Receipt and Rank]] &mdash; Choose where the **Points Receipt** text is displayed
 - [[Point Watcher]] &mdash; Choose where the **Point Watcher** is placed
 - [[Stream Preview]] &mdash; Get a live video preview of streams when hovering over their channel (side panel)
 - [[Watch Time]] &mdash; Choose where the **Watch Time** is placed
