@@ -15,6 +15,7 @@
 - [[Prevent Hosting]] &mdash; When a channel begins hosting, go to the __Next Channel__
 - [[Prevent Raiding]] &mdash; When a raid begins, go to the __Next Channel__
 - [[Prime Loot]] &mdash; Claim and dismiss **Prime Gaming Loot** offers
+- [[Prime Subscription]] &mdash; **TTV Tools** will attempt to reclaim your [Prime Subscription](https://help.twitch.tv/s/article/how-to-use-twitch-prime-subscriptions) a set number of times
 - [[Stay Live]] &mdash; When the current stream ends, got to the __Next Channel__
 - [[Time Zones]] &mdash; Convert times in the stream's title to your local time zone
 - [[View Mode]] &mdash; Change the video layout when the page first loads
