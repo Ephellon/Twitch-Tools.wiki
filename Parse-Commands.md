@@ -4,4 +4,4 @@
 
 ### Options
 
-- **Create Links** &mdash; Converts commands with links into their first link
+* Create Links &mdash; Converts commands with links into their first link
