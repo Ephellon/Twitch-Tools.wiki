@@ -6,6 +6,7 @@
 
 ### Options
 
+* Auto-load Emotes &mdash; Automatically converts emote-like text into its BetterTTV emote
 * Channel Specific Emotes &mdash; Loads emotes loaded to the channel (by the broadcaster)
 * Emote Location &mdash; Defines what type of emotes to load
     - **Trending** &mdash; the most popular emotes
