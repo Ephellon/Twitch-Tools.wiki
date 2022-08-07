@@ -10,4 +10,4 @@
 ----
 
 # 2022-08-06 (August 6)
-* There are a few known issues regarding the new (subtle) Twitch layout. Please update to `v4.25` as soon as possible
+* There are a few known issues regarding the new (subtle) Twitch layout. Please [update to `v4.26`](/Ephellon/Twitch-Tools/releases/latest) as soon as possible
