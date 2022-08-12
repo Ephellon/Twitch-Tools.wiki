@@ -14,7 +14,7 @@ Enter the text you want to hide as a comma-separated list.
 
 For instance, to hide in-text ads you could use:
 
-> Case insensitive, matches entire word
+> Case insensitive, matches partial word
 ```
 merch,promo,sponsor
 ```
