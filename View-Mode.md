@@ -21,7 +21,7 @@
 
 * `Fullwidth Mode` &mdash; Displays the video, and banner
 
-<details><summary>What it looks like with <b>Vide Mode</b> set to <code>Fullscreen Mode</code></summary>
+<details><summary>What it looks like with <b>Wide Mode</b> set to <code>Fullscreen Mode</code></summary>
 
 ![view-mode-fullscreen](https://user-images.githubusercontent.com/8632548/131420821-c31fdb04-b71d-407d-bfa0-6cb9395144a0.png)
 </details>
