@@ -11,3 +11,7 @@
 
 # 2022-08-06 (August 6)
 * There are a few known issues regarding the new (subtle) Twitch layout. Please [update](/Ephellon/Twitch-Tools/releases/latest) as soon as possible
+
+----
+# 2022-09-02 (September 2)
+* There is a known issue with First in Line causing 100% CPU usage. The next update (`v5.28`) has the issue fixed
