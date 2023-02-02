@@ -28,3 +28,7 @@
 ----
 # 2022-09-02 (September 2)
 * There is a known issue with First in Line causing 100% CPU usage. The next update (`v5.28`) has the issue fixed
+
+----
+# 2023-02-20 (February 2)
+* Sync-tokens will all be migrated to v2 (slated for `v5.32`)
