@@ -32,3 +32,7 @@
 ----
 # 2023-02-20 (February 2)
 * Sync-tokens will all be migrated to v2 (slated for `v5.32`)
+
+----
+# 2023-06-01 (June 1)
+* __IMPORTANT__: Please visit the Settings page to convert to the new storage system
