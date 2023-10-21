@@ -36,3 +36,8 @@
 ----
 # 2023-06-01 (June 1)
 * __IMPORTANT__: Please visit the Settings page to convert to the new storage system
+
+----
+
+# 2023-10-21 (October 21)
+* [Twitch drops](https://help.twitch.tv/s/article/mission-based-drops) can now be auto-claimed!
