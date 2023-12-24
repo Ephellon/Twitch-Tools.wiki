@@ -41,3 +41,9 @@
 
 # 2023-10-21 (October 21)
 * [Twitch drops](https://help.twitch.tv/s/article/mission-based-drops) can now be auto-claimed!
+
+----
+
+# 2023-12-21 (December 21)
+* Clips can now be downloaded! Visit a clip URL and look for the ⬇️ (download) button
+* Video-recording has been fixed!
