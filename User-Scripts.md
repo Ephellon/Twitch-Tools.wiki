@@ -30,7 +30,7 @@ await (.command is "hello")
 * `POST` sends a message to chat; `REPLY` answers the message that triggered it
 * `#live`, `#viewers`, `#title` … read the channel; `.sender`, `.argument`, `.message` … read the message
 
-See [[TTV DSL Examples]] for more, and the [language specification](https://github.com/Ephellon/Twitch-Tools/blob/master/src/dsl/SPEC.md) for everything the language can do.
+See [[TTV DSL Examples]] for more, and the [language specification](https://github.com/Ephellon/Twitch-Tools/blob/master/ttv-tools/dsl/SPEC.md) for everything the language can do.
 
 ### Where scripts run
 
