@@ -1,5 +1,7 @@
 # Welcome to the Twitch Tools wiki!
 
+> **TTV Tools v6 is in pre-release.** See [[News]] for what's new, and [report issues](https://github.com/Ephellon/Twitch-Tools/issues) you run into.
+
 **Use this wiki to explore features and see examples of how they are used.**
 
 ### Automation
@@ -12,13 +14,17 @@
 - [[Kill Extensions]] &mdash; Do not allow Twitch&trade; extensions to display over the stream
 - [[Next Channel]] &mdash; Decide how the next channel is chosen (after __Up Next__ is empty)
 - [[Parse Commands]] &mdash; Parses commands found on the page
-- [[Prevent Hosting]] &mdash; When a channel begins hosting, go to the __Next Channel__
 - [[Prevent Raiding]] &mdash; When a raid begins, go to the __Next Channel__
 - [[Prime Loot]] &mdash; Claim and dismiss **Prime Gaming Loot** offers
 - [[Prime Subscription]] &mdash; **TTV Tools** will attempt to reclaim your [Prime Subscription](https://help.twitch.tv/s/article/how-to-use-twitch-prime-subscriptions) a set number of times
 - [[Stay Live]] &mdash; When the current stream ends, got to the __Next Channel__
 - [[Time Zones]] &mdash; Convert times in the stream's title to your local time zone
 - [[View Mode]] &mdash; Change the video layout when the page first loads
+
+### User Scripts
+
+- [[User Scripts]] &mdash; Write your own chat automation in the TTV DSL
+- [[TTV DSL Examples]] &mdash; Ready-to-use scripts to start from
 
 ### Chat & Messaging
 
