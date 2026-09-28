@@ -47,3 +47,15 @@
 # 2023-12-21 (December 21)
 * Clips can now be downloaded! Visit a clip URL and look for the ⬇️ (download) button
 * Video-recording has been fixed!
+
+----
+
+# 2026-09-28 (September 28)
+* **`v6` pre-release** is available from the [releases](https://github.com/Ephellon/Twitch-Tools/releases) page; the Chrome Web Store keeps the stable version
+* New: [[User Scripts]] &mdash; write your own chat automation in the TTV DSL (see [[TTV DSL Examples]])
+* New: every option has a default, including options added by an update; settings (and scripts) export to and restore from a file
+* New: an experimental Firefox build (`ttv-tools-firefox.zip`)
+* Fixed: Up Next skipping (#52), the current channel being queued (#55), the flashing panel (#44), Auto-Focus undoing a manual pause (#56); Stay Live on offline channels (#50); Lurking volume (#26); "Buy when available" (#48); offline channels stuck reloading; the left navigation collapsing (#42)
+* Removed: [[Prevent Hosting]] (Twitch removed hosting)
+* Found something odd? [Open an issue](https://github.com/Ephellon/Twitch-Tools/issues) &mdash; more eyes find more bugs
+

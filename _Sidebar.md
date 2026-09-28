@@ -8,7 +8,6 @@
 - [[Kill Extensions]]
 - [[Next Channel]]
 - [[Parse Commands]]
-- [[Prevent Hosting]]
 - [[Prevent Raiding]]
 - [[Prime Loot]]
 - [[Prime Subscription]]
@@ -69,6 +68,19 @@
 - [[Recover Pages]]
 - [[Recover Stream]]
 - [[Recover Video]]
+
+</details>
+
+<details><summary>User Scripts</summary>
+
+- [[User Scripts]]
+- [[TTV DSL Examples]]
+    - [[Hello Bot|Example-Hello-Bot]]
+    - [[Stream Info|Example-Stream-Info]]
+    - [[Stream Timers|Example-Stream-Timers]]
+    - [[Link Guard|Example-Link-Guard]]
+    - [[Raid Shoutouts|Example-Raid-Shoutouts]]
+    - [[Dice & Games|Example-Dice-and-Games]]
 
 </details>
 

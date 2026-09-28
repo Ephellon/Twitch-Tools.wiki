@@ -1,3 +1,5 @@
+> **Removed in `v6`.** Twitch removed hosting in 2022, so this feature no longer does anything.
+
 > When a channel begins hosting, go to the **Next Channel**
 
 * The default value is `Allow all channels to host`
