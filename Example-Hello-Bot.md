@@ -1,5 +1,7 @@
 # Example: Hello Bot
 
+> **v6 only.** [[User Scripts]] are in the `v6` pre-release. This script uses TTV DSL **v2.1**.
+
 Greets chat on `!hello`, waves on `!bye`, remembers who it greeted last, salutes moderators,
 and reminds chat it's there every fifteen minutes — but only while you're live. This is the
 script TTV Tools ships with, grown a little.

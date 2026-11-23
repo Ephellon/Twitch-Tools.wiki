@@ -1,5 +1,7 @@
 # Example: Stream Info
 
+> **v6 only.** [[User Scripts]] are in the `v6` pre-release. This script uses TTV DSL **v2.1**.
+
 `!game`, `!title`, `!viewers` and `!uptime` — answered from the channel's live data, so the
 answers are always current.
 

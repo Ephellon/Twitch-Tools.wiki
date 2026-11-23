@@ -20,5 +20,6 @@
 
 ### Good to know
 
-* The first free tab gets the channel. If there is no free tab, nothing happens
-* If the channel's tab closes while the stream is live, another tab goes to the channel
+* TTV Tools checks about once a minute
+* A free tab is a tab on a channel page (not the **Up Next** tab, and not already used by **Max Watchtime**). One of them is picked at random. If there is no free tab, nothing happens
+* If the channel's tab closes while the stream is live, another tab goes to the channel at the next check

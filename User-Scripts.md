@@ -1,8 +1,9 @@
 > Write your own chat automation in the **TTV DSL**, and run it inside TTV Tools
 
+> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **v2.1**.
+
 * Each script is its own small feature, with its own switch and settings
 * Scripts live in **Settings › User Scripts**
-* **v6 only** (pre-release)
 
 ### Managing scripts
 
@@ -16,7 +17,7 @@ Every installed script gets its own section under the list: a switch (**off** un
 
 ### A first script
 
-```
+```ttv
 plugin hello_bot -- "Hello Bot"
     about "Replies when someone says !hello."
     setting reply: text "Hi there!" -- "Reply with the following"
@@ -25,22 +26,25 @@ await (.command is "hello")
     REPLY setting.reply
 ```
 
-* `plugin` names the script and declares its settings (`checkbox`, `number`, `text`, `select`)
-* `await …` waits for something to happen in chat (a command, a message, a raid) or for time to pass (`await 15:00`)
+* `plugin` names the script and declares its settings (`checkbox`, `number`, `text`, `select`). `setting.name` reads one
+* `await …` waits for something to happen in chat (a command, a message, a raid) or for time to pass (`await 15:00`). `after 1:00` waits once
 * `POST` sends a message to chat; `REPLY` answers the message that triggered it
-* `#live`, `#viewers`, `#title` … read the channel; `.sender`, `.argument`, `.message` … read the message
+* `#live`, `#game`, `#title`, `#viewers`, `#uptime` … read the channel; `.sender`, `.command`, `.argument` … read the message
+* `[moderator]`, `[vip moderator]` are badges; emotes are plain text, like `'Kappa'`
+* Names in ALL-CAPS (`POST`, `USERNAME`) belong to TTV Tools. Your own variables use lower-case letters
 
-See [[TTV DSL Examples]] for more, and the [language specification](https://github.com/Ephellon/Twitch-Tools/blob/master/ttv-tools/dsl/SPEC.md) for everything the language can do.
+The full version of this script is [[Hello Bot|Example-Hello-Bot]]. See [[TTV DSL Examples]] for more, and the [language specification](https://github.com/Ephellon/Twitch-Tools/blob/claude/trusting-gauss-7hxa5n/src/dsl/SPEC.md) for everything the language can do.
 
 ### Where scripts run
 
-* `frames chat` (the default) &mdash; in chat, on channel pages and in pop-out chat
-* `frames main` &mdash; on channel pages only (`goto`, which moves to another channel, only works here)
+* `frames chat` (the default) &mdash; in chat, on `www.twitch.tv` and in pop-out chat
+* `frames main` &mdash; on the channel page
+* A script can list both: `frames chat, main`
 * A script restarts when you change its settings, and when you move to another channel
 
 ### Permissions
 
-A script that needs more than chat asks for it with a `using … +permission` line, for example `+read:datetime` to read the time. Such a script only runs once you **approve** it; the prompt lists every permission with the reason the script gives. If an edit changes what a script asks for, it must be approved again.
+A script that needs more than chat asks for it on a `using` line, for example `+read:datetime` to read the clock, or `+eval:calc` for arithmetic. Such a script only runs once you **approve** it; the prompt lists every permission with the reason the script gives. A `+write:…` or `+eval:…` permission must come with a reason (`-- "…"`), or the script can't be saved. If an edit changes what a script asks for, it must be approved again.
 
 ### Backups
 
