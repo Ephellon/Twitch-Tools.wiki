@@ -1,77 +1,117 @@
-<details><summary>Automation</summary>
+<details><summary>Up Next & Channel Hopping</summary>
 
+- [[Auto-Follow]]
 - [[Auto-Join]]
-- [[Claim Bonuses]]
-- [[Easy Lurk]]
-- [[First in Line / Up Next]]
-- [[Follows]]
-- [[Kill Extensions]]
-- [[Next Channel]]
-- [[Parse Commands]]
+- [[Max Watchtime]]
+- [[Next Channel Pick|Next-Channel-Pick]]
 - [[Prevent Raiding]]
-- [[Prime Loot]]
-- [[Prime Subscription]]
 - [[Stay Live]]
-- [[Time Zones]]
-- [[View Mode]]
+- [[Streak Saver]]
+- [[Up Next]]
+- [[Prevent Hosting]]
 
 </details>
 
-<details><summary>Chat & Messaging</summary>
+<details><summary>Lurking</summary>
+
+- [[Easy Lurk]]
+- [[Kill Extensions]]
+- [[Lurk Message]]
+
+</details>
+
+<details><summary>Free Points & Loot</summary>
+
+- [[Auto-Claim Bonuses|Auto-Claim-Bonuses]]
+- [[Claim Drops]]
+- [[Claim Prime Loot|Claim-Prime-Loot]]
+- [[Prime Subscription]]
+
+</details>
+
+<details><summary>Points & Bits Info</summary>
+
+- [[Channel Points Receipt]]
+- [[Convert Bits]]
+- [[Point Watcher]]
+- [[Points Receipt & Rank|Points-Receipt-and-Rank]]
+- [[Rewards Calculator]]
+- [[Watch Time]]
+
+</details>
+
+<details><summary>Reading Chat</summary>
 
 - [[BetterTTV Emotes]]
 - [[Filter Messages]]
 - [[Highlight Mentions]]
 - [[Highlight Phrases]]
-- [[Link Maker]]
-- [[Native Reply]]
 - [[Notification Sounds]]
 - [[Prevent Spam]]
 - [[Recover Chat]]
-- [[Show pop-ups]]
-- [[Simplify Chat]]
+- [[Recover Messages]]
+- [[Show Pop-ups|Show-pop-ups]]
+- [[Simpler Chat|Simpler-Chat]]
 
 </details>
 
-<details><summary>Currencies</summary>
+<details><summary>Talking in Chat</summary>
 
-- [[Convert Bits]]
-- [[Channel Points Receipt]]
-- [[Rewards Calculator]]
+- [[Link Maker]]
+- [[Native Reply]]
+- [[Parse Commands]]
 
 </details>
 
-<details><summary>Customization</summary>
+<details><summary>Fix Broken Streams</summary>
+
+- [[Hide Blank Ads]]
+- [[Keep Pop-outs]]
+- [[RAM Alarms]]
+- [[Stream Recovery]]
+
+</details>
+
+<details><summary>Looks & Extras</summary>
 
 - [[Accent Color]]
-- [[Easy Lurk]]
-- [[Hide Blank Ads]]
-- [[Points Receipt and Rank]]
-- [[Point Watcher]]
+- [[Block Banners]]
+- [[Clips & DVR|Clips-and-DVR]]
+- [[Context Menu Override]]
+- [[Game Store Links]]
 - [[Stream Preview]]
-- [[Watch Time]]
+- [[Time Zones]]
+- [[View Mode]]
 
 </details>
 
-<details><summary>Networking</summary>
+<details><summary>Data & Sync</summary>
 
-- [[Export Settings]]
-- [[Video Clips]]
-
-</details>
-
-<details><summary>Video Recovery</summary>
-
-- [[Keep Pop-out]]
-- [[Recover Ads]]
-- [[Recover Frames]]
-- [[Recover Pages]]
-- [[Recover Stream]]
-- [[Recover Video]]
+- [[Data Usage]]
+- [[Low Data Usage]]
+- [[Site Access]]
+- [[Sync & Backup|Sync-and-Backup]]
+- [[Language]]
 
 </details>
 
-<details><summary>User Scripts</summary>
+<details><summary>Troubleshooting</summary>
+
+- [[Troubleshooting]]
+- [[Debug Recording]]
+- [[Extra Keyboard Shortcuts]]
+
+</details>
+
+<details><summary>Experimental</summary>
+
+- [[Auto-Focus]]
+- [[Convert Emotes]]
+- [[Soft Unban]]
+
+</details>
+
+<details><summary>User Scripts (v6)</summary>
 
 - [[User Scripts]]
 - [[TTV DSL Examples]]
@@ -84,12 +124,4 @@
 
 </details>
 
-<details><summary>Experimental Features</summary>
-
-- [[Auto-Focus]]
-- [[Convert Emotes]]
-- [[Soft Unban]]
-
-</details>
-
-[[News]]
+[[About TTV Tools|About-TTV-Tools]] · [[News]]

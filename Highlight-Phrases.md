@@ -1,20 +1,20 @@
-> Highlight messages across all channels
+> Highlight messages that contain one of your phrases, in every channel
 
-* This feature allows you to highlight messages
-
-* The list is comma-separated (CSV)
-
-![filter-messages](https://user-images.githubusercontent.com/8632548/102678228-61e71000-4164-11eb-918e-6a7604fb01b9.png)
+* Find it in **Settings › Reading Chat › Highlight Phrases**
+* The default is *off*
+* Added in `v4.1`
+* Enter your phrases as a comma-separated list. The rules work the same way as in [[Filter Messages]]
+* To also play a sound, turn on **Phrases** in [[Notification Sounds]]
 
 ### How-to
 
 <details><summary>How to highlight messages that contain certain words</summary>
 
-Enter the text you want to highlight as a comma-separated list.
+Enter the words you want to highlight as a comma-separated list.
 
-For instance, to highlight in-text ads you could use:
+For example, to highlight messages about the streamer's shop:
 
-> Case insensitive, matches partial word
+> Not case-sensitive, matches part of a word
 ```
 merch,promo,sponsor
 ```
@@ -22,9 +22,9 @@ merch,promo,sponsor
 
 <details><summary>How to highlight messages that contain certain emotes</summary>
 
-Enter the emote name you want to highlight, padded by colons (`:`).
+Enter the emote's name, with a colon (`:`) on each side.
 
-> Case sensitive, matches entire word
+> Case-sensitive, matches the whole word
 ```
 :LUL:,:KEKW:
 ```
@@ -32,24 +32,24 @@ Enter the emote name you want to highlight, padded by colons (`:`).
 
 <details><summary>How to highlight messages from certain users</summary>
 
-Enter the username(s) you want to highlight, preceded by `@`.
+Enter the usernames you want to highlight, each with `@` in front.
 
-> Case insensitive, matches entire word
+> Not case-sensitive, matches the whole word
 ```
 @username,@otherUsername
 ```
 </details>
 
-<details><summary>How to highlight messages from certain badges</summary>
+<details><summary>How to highlight messages from users with certain badges</summary>
 
-Enter the badge(s) you want to highlight, encased in `<>`.
+Enter the badges you want to highlight, each inside `<>`.
 
-> Case insensitive, matches partial word
+> Not case-sensitive, matches part of a word
 ```
 <badge>,<another badge>
 ```
 
-Only part of badge names are required &rarr;
+Only part of the badge name is needed:
 ```
 <cheer> = <cheer100> <cheer500> ...
 <mod> = <moderator>
@@ -57,35 +57,35 @@ Only part of badge names are required &rarr;
 ```
 </details>
 
-<details><summary>How to highlight messages on certain channels</summary>
+<details><summary>How to highlight messages in certain channels</summary>
 
-Enter the text you want to highlight, preceded by the channel's name.
+Put `/` and the channel's name in front of the rule.
 
-> Case insensitive
+> Not case-sensitive
 ```
-/channelname text-to-hide
-/channelname :emote-to-hide:
-/channelname @username-to-hide
-/channelname <badge-to-hide>
+/channelname text-to-highlight
+/channelname :emote-to-highlight:
+/channelname @username-to-highlight
+/channelname <badge-to-highlight>
 ```
 </details>
 
-<details><summary>How to highlight messages using <a href="https://javascript.info/regular-expressions">JavaScript-based RegExp</a></summary>
+<details><summary>How to highlight messages with a <a href="https://javascript.info/regular-expressions">JavaScript RegExp</a> pattern</summary>
 
-Enter the RegExp you want to highlight.
+Enter the pattern you want to highlight.
 
-For instance, if you want to highlight all messages that contain the word `swear`
+For example, to highlight every message with the word `praise` or `good word`:
 
-> Case insensitive
+> Not case-sensitive
 ```
-swears?
+praises?|g[o0]+d w[o0]rd
 ```
 
-* Will highlight: swear, swears, SWEAR, SWEARS...
+* This highlights: praise, praises, PRAISE, good word, g00d w0rd...
 </details>
 
 ### Easy highlighter
 
-* In conjunction with the phrase highlighters, you can also highlight users and emotes by selecting the `favorite` icon from their profile
+* You can also highlight a user or an emote from their card. Click the `favorite` icon
 
 ![easy-filter](https://user-images.githubusercontent.com/8632548/131419702-fc282c81-e038-48af-9cc8-ea84f9db8647.png)

@@ -1,25 +1,13 @@
-> **Removed in `v6`.** Twitch removed hosting in 2022, so this feature no longer does anything.
+> **This setting no longer does anything.** Twitch&trade; removed hosting in 2022. The setting is still in `v5`, and it is removed in `v6`
 
-> When a channel begins hosting, go to the **Next Channel**
+* Find it in **Settings › Up Next & Channel Hopping › Prevent Hosting** (`v5` only)
+* The default is *Off (allow every host)*
+* For raids, see [[Prevent Raiding]]
 
-* The default value is `Allow all channels to host`
+### What it used to do
 
-* When active, certain channels will not be allowed to host
+When a channel started hosting another channel, go to the next channel instead.
 
-<!-- TODO - add image -->
-
-### Options
-
-> Allow all channels to host
-
-* All channels will be allowed to host
-
-> Prevent all channels from hosting
-
-* Any channel that's hosting will be left (if another channel is available)
-
-> Prevent unfollowed channels from being hosted
-
-* Any channel that's hosting an unfollowed channel will be left (if another channel is available)
-    * e.g. if you follow `channel A` (hosting) but not `channel B` (being hosted), leave the stream
-    * but, if you follow both `A` and `B`, simply head to `B`'s stream
+* *Off (allow every host)* &mdash; Every host is followed
+* *Leave every host* &mdash; Leave every host, and go to the next channel (if one is live)
+* *Leave when the hosted channel isn't followed* &mdash; Leave the host if you don't follow the hosted channel

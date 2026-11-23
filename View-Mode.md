@@ -1,29 +1,37 @@
-> Changes the viewing mode of the page when the page loads
+> After a page loads, switch to the view mode you pick
 
-<details><summary>What it looks like with <b>View Mode</b> set to <code>Default Mode</code></summary>
+* Find it in **Settings › Looks & Extras › View Mode**
+* The default is *Don't change it*
+* Added in `v3.1.5`
+
+### Options
+
+* *Don't change it* &mdash; Keep Twitch&trade;'s own layout
+
+<details><summary>What <b>Default Mode</b> looks like</summary>
 
 ![view-mode--default](https://user-images.githubusercontent.com/8632548/131420631-12390f12-32bd-4071-95f1-a16db0cd92cb.png)
 </details>
 
-* `Default Mode` &mdash; Displays the video, banner, and chat
+* *Default Mode (banner + chat)* &mdash; Shows the video, the banner and chat
 
-<details><summary>What it looks like with <b>View Mode</b> set to <code>Theatre Mode</code></summary>
+<details><summary>What <b>Theatre Mode</b> looks like</summary>
 
 ![view-mode--theatre](https://user-images.githubusercontent.com/8632548/131420758-520575fe-e889-4b00-b2e3-32395f9aa5e1.png)
 </details>
 
-* `Theatre Mode` &mdash; Displays the video, and chat
+* *Theatre Mode (chat)* &mdash; Shows the video and chat
 
-<details><summary>What it looks like with <b>View Mode</b> set to <code>Fullwidth Mode</code></summary>
+<details><summary>What <b>Fullwidth Mode</b> looks like</summary>
 
 ![view-mode--fullwidth](https://user-images.githubusercontent.com/8632548/131420792-69afbad0-153d-4ee7-8ee6-ed7a00527346.png)
 </details>
 
-* `Fullwidth Mode` &mdash; Displays the video, and banner
+* *Fullwidth Mode (banner)* &mdash; Shows the video and the banner
 
-<details><summary>What it looks like with <b>View Mode</b> set to <code>Fullscreen Mode</code></summary>
+<details><summary>What <b>Fullscreen Mode</b> looks like</summary>
 
 ![view-mode-fullscreen](https://user-images.githubusercontent.com/8632548/131420821-c31fdb04-b71d-407d-bfa0-6cb9395144a0.png)
 </details>
 
-* `Fullscreen Mode` &mdash; Displays the video
+* *Fullscreen Mode* &mdash; Shows only the video

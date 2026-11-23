@@ -1,8 +1,8 @@
 > Write your own chat automation in the **TTV DSL**, and run it inside TTV Tools
 
 * Each script is its own small feature, with its own switch and settings
-* Scripts live in **Settings → User Scripts**
-* New in `v6` (pre-release)
+* Scripts live in **Settings › User Scripts**
+* **v6 only** (pre-release)
 
 ### Managing scripts
 
@@ -44,4 +44,4 @@ A script that needs more than chat asks for it with a `using … +permission` li
 
 ### Backups
 
-Scripts, approvals and every script's settings are included in [[Export Settings]] / Restore.
+Scripts, approvals and every script's settings are included in [[Sync & Backup|Sync-and-Backup]] (**Export file** / **Restore file**).

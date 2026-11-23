@@ -1,7 +1,8 @@
-> Choose where the **Watch Time** is placed
+> Where should Watch Time be shown?
 
-* The default value is `Do not display`
+* Find it in **Settings › Points & Bits Info › Watch Time**
+* The default is *Do not display*
+* Pick *Over the video* or *Under the video*
+* Watch Time shows how long you have watched the stream. It is placed after the stream's live time (`00:05:35` in the example)
 
-* When active, the text is placed after the stream's live time (`00:05:35` in the example)
-
-![points-receipt](https://user-images.githubusercontent.com/8632548/104834579-a6e28d00-585d-11eb-836a-dedf1bc13729.png)
+![watch-time](https://user-images.githubusercontent.com/8632548/104834579-a6e28d00-585d-11eb-836a-dedf1bc13729.png)
