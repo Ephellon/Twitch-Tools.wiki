@@ -1,6 +1,6 @@
 > Write your own chat automation in the **TTV DSL**, and run it inside TTV Tools
 
-> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **v2.1**.
+> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **2.1.2**.
 
 * Each script is its own small feature, with its own switch and settings
 * Scripts live in **Settings › User Scripts**
@@ -33,7 +33,57 @@ await (.command is "hello")
 * `[moderator]`, `[vip moderator]` are badges; emotes are plain text, like `'Kappa'`
 * Names in ALL-CAPS (`POST`, `USERNAME`) belong to TTV Tools. Your own variables use lower-case letters
 
-The full version of this script is [[Hello Bot|Example-Hello-Bot]]. See [[TTV DSL Examples]] for more, and the [language specification](https://github.com/Ephellon/Twitch-Tools/blob/claude/trusting-gauss-7hxa5n/src/dsl/SPEC.md) for everything the language can do.
+### Messages with `${ }`
+
+Text in backticks is a **template**. It is the normal way to write a message. `${ … }` puts a value into the text:
+
+```ttv
+await (.message is SOMETHING)
+    REPLY `what do you want now, ${ .sender }?`
+```
+
+Every `${` must be closed by a `}`. There are two ways to write one.
+
+**On one line.** If there is code after the `${`, close it with `}` on the same line. The code can go onto more lines only inside `( )` or `[ ]`:
+
+```ttv
+POST `I pick ${ any from (
+    `red`
+    `blue`
+) }!`
+```
+
+**Over several lines.** If the `${` is the last thing on its line, write the code on the next lines. Indent those lines **deeper** than the line with the `${`. Then close it with `}` at the start of a line, back at the first line's indentation:
+
+```ttv
+await (.message is SOMETHING)
+    POST `hi ${
+        any from (
+            .sender
+            `friend`
+        )
+    }!`
+```
+
+**To show `${` as text, write `\${`:**
+
+```ttv
+POST `cost: \${ dollars`         // sends: cost: ${ dollars
+```
+
+**The error.** A `${` that is not closed is an error. The editor marks the `${` itself:
+
+```text
+This `${` is never closed
+```
+
+To fix it, do one of these:
+
+* Add the missing `}` on the same line
+* Or end the line right after `${`, indent the next lines deeper, and put `}` at the start of a line
+* Or, if you meant the characters `${`, write `\${`
+
+The full version of the first script is [[Hello Bot|Example-Hello-Bot]]. See [[TTV DSL Examples]] for more, and the [language specification](https://github.com/Ephellon/Twitch-Tools/blob/claude/trusting-gauss-7hxa5n/src/dsl/SPEC.md) for everything the language can do.
 
 ### Where scripts run
 
