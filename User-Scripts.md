@@ -39,14 +39,16 @@ await (.command is "hello")
 
 ```ttv
 greeting <- `Hi there!`
-delay <- 5:00
+delay <- 0:05
 choices <- (`rock`, `paper`, `scissors`)
 
 await (.command is "rps")
-    REPLY `${ greeting } I pick ${ 1st of choices }.`
+    REPLY `${ greeting } Ready?`
+    after delay
+        REPLY `I pick ${ any from choices }!`
 ```
 
-* A `<-` value must be written out in full: text, a number, a time like `5:00`, `true` / `false`, or a list of those. It can't use `${ }`, another name, `calc( … )` or anything else worked out while the script runs. For those, use `->`
+* A `<-` value must be written out in full: text, a number, a time like `0:05`, `true` / `false`, or a list of those. It can't use `${ }`, another name, `calc( … )` or anything else worked out while the script runs. For those, use `->`
 * At the top level, a `<-` name is set before the script starts, so every part of the script can use it
 * `<-` goes on a line of its own, and each name gets only one `<-` in a block
 * `a <-> b` swaps the values of two names
