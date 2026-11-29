@@ -1,6 +1,6 @@
 > Write your own chat automation in the **TTV DSL**, and run it inside TTV Tools
 
-> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **2.1.2**.
+> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **2.2.0**.
 
 * Each script is its own small feature, with its own switch and settings
 * Scripts live in **Settings › User Scripts**
@@ -32,6 +32,24 @@ await (.command is "hello")
 * `#live`, `#game`, `#title`, `#viewers`, `#uptime` … read the channel; `.sender`, `.command`, `.argument` … read the message
 * `[moderator]`, `[vip moderator]` are badges; emotes are plain text, like `'Kappa'`
 * Names in ALL-CAPS (`POST`, `USERNAME`) belong to TTV Tools. Your own variables use lower-case letters
+
+### Fixed values with `<-`
+
+`value -> name` gives a name a value. For a value that never changes, write it the other way round, with `<-`:
+
+```ttv
+greeting <- `Hi there!`
+delay <- 5:00
+choices <- (`rock`, `paper`, `scissors`)
+
+await (.command is "rps")
+    REPLY `${ greeting } I pick ${ 1st of choices }.`
+```
+
+* A `<-` value must be written out in full: text, a number, a time like `5:00`, `true` / `false`, or a list of those. It can't use `${ }`, another name, `calc( … )` or anything else worked out while the script runs. For those, use `->`
+* At the top level, a `<-` name is set before the script starts, so every part of the script can use it
+* `<-` goes on a line of its own, and each name gets only one `<-` in a block
+* `a <-> b` swaps the values of two names
 
 ### Messages with `${ }`
 
