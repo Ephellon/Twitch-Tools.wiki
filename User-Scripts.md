@@ -1,6 +1,6 @@
 > Write your own chat automation in the **TTV DSL**, and run it inside TTV Tools
 
-> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **2.2.0**.
+> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **2.2.1**.
 
 * Each script is its own small feature, with its own switch and settings
 * Scripts live in **Settings › User Scripts**
