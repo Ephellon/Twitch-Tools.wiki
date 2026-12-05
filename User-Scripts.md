@@ -1,6 +1,6 @@
 > Write your own chat automation in the **TTV DSL**, and run it inside TTV Tools
 
-> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **2.2.1**.
+> **v6 only.** User Scripts are in the `v6` pre-release, not in the Chrome Web Store version (`v5`). This wiki describes TTV DSL **2.3.0**.
 
 * Each script is its own small feature, with its own switch and settings
 * Scripts live in **Settings › User Scripts**
@@ -104,6 +104,21 @@ To fix it, do one of these:
 * Or, if you meant the characters `${`, write `\${`
 
 The full version of the first script is [[Hello Bot|Example-Hello-Bot]]. See [[TTV DSL Examples]] for more, and the [language specification](https://github.com/Ephellon/Twitch-Tools/blob/claude/trusting-gauss-7hxa5n/src/dsl/SPEC.md) for everything the language can do.
+
+### `POST?` (ask first)
+
+Put `?` right after `POST`, with no space, and TTV Tools asks you before the message goes to chat. It shows you the message, and sends it only if you click **Send**:
+
+```ttv
+await (.raider is SOMETHING)
+    POST? `!so ${ .raider }`
+```
+
+* **Skip**, or no answer within a minute, sends nothing
+* The script doesn't wait for your answer. The lines after `POST?`, and the rest of the script, go on running
+* If the script stops before you answer, the question closes and nothing is sent
+* At most 3 questions can wait at once. Another `POST?` is skipped
+* Only `POST` can ask. `REPLY?`, and `POST ?` with a space, are errors
 
 ### Where scripts run
 
