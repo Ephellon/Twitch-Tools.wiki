@@ -8,12 +8,12 @@
 
 <details><summary>What it looks like with lurking <b>off</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/102678046-fc465400-4162-11eb-9a5a-f0b7b289cbb6.png)
+![Easy Lurk off](https://user-images.githubusercontent.com/8632548/102678046-fc465400-4162-11eb-9a5a-f0b7b289cbb6.png)
 </details>
 
 <details><summary>What it looks like with lurking <b>on</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/102678045-f8b2cd00-4162-11eb-886f-d2a5d99636ea.png)
+![Easy Lurk on](https://user-images.githubusercontent.com/8632548/102678045-f8b2cd00-4162-11eb-886f-d2a5d99636ea.png)
 </details>
 
 * **Lurking on** &mdash; The video uses its lowest quality (this depends on the channel). The volume and chat change if you turned on the extras below

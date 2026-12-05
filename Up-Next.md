@@ -37,7 +37,7 @@ Live channels wait in the **Up Next** panel. One minute before **Up Next** moves
 * **LIVE Reminders** &mdash; Adds a reminder button to a channel's **About** panel. The default is *on*
 * **Keep Reminders** &mdash; Keep a LIVE Reminder after it goes off, instead of removing it. The default is *off*
 
-![image](https://user-images.githubusercontent.com/8632548/102679246-78449a00-416b-11eb-870e-aa22f23edd5d.png)
+![The Up Next panel](https://user-images.githubusercontent.com/8632548/102679246-78449a00-416b-11eb-870e-aa22f23edd5d.png)
 
 #### Rushing
 
