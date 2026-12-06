@@ -114,7 +114,7 @@ await (.raider is SOMETHING)
     POST? `!so ${ .raider }`
 ```
 
-* **Skip**, or no answer within a minute, sends nothing
+* **Skip**, or no answer within a minute, sends nothing. The minute pauses while your pointer is over the question
 * The script doesn't wait for your answer. The lines after `POST?`, and the rest of the script, go on running
 * If the script stops before you answer, the question closes and nothing is sent
 * At most 3 questions can wait at once. Another `POST?` is skipped
